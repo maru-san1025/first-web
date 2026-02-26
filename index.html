@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>旅行備忘録</title>
+    <meta name="description" content ="旅行記">
+    <meta name="viewport" content="width=device-width", initial-scale=1.0>
+    <style>
+      /* デザイン（CSS）*/
+      body { 
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;f;
+        line-height: 1.8;
+        background-color: #f9f9f7;
+        margin: 0;
+        color:#333;
+      }
+      header { 
+        background: #2c3e50;
+        padding: 60px 20px;
+        text-align: center; 
+        width: 100%;        
+        border-bottom: 1px solid #dfe6e9; /* 境界線 */
+      }
+
+      header  h1{ 
+        color: #ffffff; 
+        letter-spacing: 0.2em;
+        margin: 0;
+      }
+
+      header p {
+        color: #bdc3c7;
+        font-size: 0.9rem;
+        margin-top: 10px;
+      }
+
+      .container { 
+        max-width: 750px; 
+        margin: 0 auto;
+        padding: 20px; }
+
+      /* 記事 */
+      .card { 
+        margin-bottom: 40px; /* カード同士の間隔 */
+        background: #ffffff; 
+        border-radius: 8px; /* 角丸 */
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+        overflow: hidden;
+      }
+
+      /* カード内の余白 */
+      .card-content {
+        padding: 30px; 
+      }  
+    /* 日付の見出し */
+h2 {
+  color: #2c3e50; /* 深い紺色 */
+  font-size: 1.4rem;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 5px;
+  display: inline-block; /* 下線を文字の長さに合わせる */
+  margin-bottom: 10px;
+}
+
+/* 行程の見出し */
+h3 {
+  color: #546e7a;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+/* 写真の調整 */
+.card-content img {
+  display: block;
+  margin: 20px auto; /* 写真を中央寄せに */
+  border-radius: 4px; /* 写真の角をわずかに丸く */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* 写真に軽い影 */
+  width: 80% !important; /* スマホでも見やすいよう*/
+}  
+      
+/* 文章の調整 */
+.card-content p {
+  margin-bottom: 20px;
+  text-align: justify; /* 両端を揃える */
+}      
+
+footer {
+  background: #2c3e50; /* ヘッダーとお揃い */
+  text-align: center;
+  padding: 40px;
+  color: #ffffff; 
+}
+    </style>
+  </head>
+  <body>
+
+
+     <header>
+      <h1>旅行備忘録</h1>
+      <p>～憧れの軍艦島に行ってきました～</p>
+     </header>
+
+    <div class="container">
+      <article class="card">
+        <div class="card-content">
+        <h2>令和4年11月19日</h2>
+        <h3>行程：九十九島水族館～海上自衛隊史料館</h3>
+        <p><img src="ebi.jpg" alt="団扇海老の写真" style="width: 40%;"></p>
+        <p>到着後、昼食。お店はふじ若丸中里店。生簀から出してくれた団扇海老が甘くてとても美味しかったです。しかし、2023年に閉店したようです。残念。（画像：団扇海老のイメージ）</p>
+        <p><img src="aqua.JPG" alt="エイの写真" style="width: 50%;"></p>
+        <p>九十九島水族館海きらら。広いためか混雑してなくて、ゆっくり見れました。真珠の玉出し体験もやっています。</p>
+        <p><img src="tower.jpeg" alt="史料館の写真" style="width: 50%;"></p>
+        <p>海上自衛隊佐世保史料館。自衛隊の活動を紹介する動画が放映されていました。これがとても面白くて、椅子に座ってじっくり鑑賞しました。筋肉が美しい。制服もカッコよかったです。（画像提供：（一社）長崎県観光連盟） </p>
+        </div>  
+      </article>  
+    </div>
+    <div class="container">
+      <article class="card">
+        <div class="card-content">
+        <h2>令和4年11月20日</h2>
+        <h3>行程：弓張岳（ゆみはりだけ）展望台～出島</h3>
+        <p><img src="miharasi.JPG" alt="見晴らし台の写真" style="width: 50%;"></p>
+        <p>弓張岳（ゆみはりだけ）展望台。造船所のクレーンや大きな艦船が停泊している様子が見えます。とても気持ちがいいところです。「日本の展望スポット ランキング 2017」で14位に選出されたそうです。</p>
+        <p><img src="dejima.JPG" alt="出島の写真" style="width: 50%;"></p>
+        <p>出島。音声ガイドがあります。ミルクセーキとコーヒーをいただきました。とても美味しかったです。ミルクセーキはイメージと違い、液体ではなく、アイスとかき氷の間のような感じでした。宿泊はi+land nagasaki 。オシャレでご飯が美味しいです。スパやアクティビティがあり、 ここだけで楽しめるようになっています。</p>
+        </div>  
+      </article>  
+    </div>
+    <div class="container">
+      <article class="card">
+        <div class="card-content">
+        <h2>令和4年11月21日</h2>
+        <h3>行程：軍艦島～ペンギン水族館</h3>
+        <p><img src="hune.JPG" alt="船から見た写真" style="width: 50%;"></p>
+        <p>軍艦島コンシェルジュのスーパープレミアムを予約して、軍艦島に行ってきました。軍艦島デジタルミュージアム見学後、クルーザーで軍艦島に向かいます。指定席でフリードリンク。さらに船の前方オープンデッキに優先して案内してもらえます。下船も優先してもらえます。最高です。</p>
+        <p><img src="sima.JPG" alt="軍艦島の写真" style="width: 50%;"></p>
+        <p>軍艦島に上陸。ガイドは元住人で、炭鉱経験がある方でした。事前に見学した軍艦島デジタルミュージアムでは、ハイレベルな暮らしにばかり目が行きましたが、炭鉱で働くことはいかに厳しかったかをガイドの方の説明で知りました。 近代産業で世界遺産登録されています。 </p>
+      <p><img src="pengin.JPG" alt="ペンギンの写真" style="width: 50%;"></p>
+        <p>ペンギン水族館。 たくさんの種類のペンギンがいました。好奇心旺盛なのか、人間のところに寄ってきたりしていました。可愛い。宿泊は、ゆやど雲仙新湯。 料理がとても美味しかったです。貸切風呂は洗い場ひとつだけど、お風呂広い。効果あるぞって感じの温泉でした。</p> 
+      </div>  
+      </article>  
+    </div> 
+     <div class="container">
+      <article class="card">
+        <div class="card-content">
+        <h2>令和4年11月22日</h2>
+        <h3>行程：雲仙地獄～島原城</h3>
+        <p><img src="unzen.JPG" alt="雲仙地獄" style="width: 50%;"></p>
+        <p>雲仙地獄。雲仙お山の情報館を見学して知ったのですが、キリシタンへの拷問や処刑の場として使われていたそうです。単なる景勝地だと思っていので、ちょっとショックでした。現地には猫がたくさんいて、触らせてくれます。</p>
+        <p><img src="gamadasu.JPG" alt="被災家屋の写真" style="width: 50%;"></p>
+        <p>土石流被災家屋保存公園。平成4年の雲仙普賢岳の噴火の被害をうけた家屋をそのまま保存しています。ここから車で４分くらいのところにある「がまだすドーム」で、雲仙普賢岳の噴火の映像や、火山がもたらす恵みについて学ぶことができます。すごい迫力で、しばらくドキドキが止まりませんでした。</p>
+        <p><img src="siro.JPG" alt="島原城の写真" style="width: 50%;"></p>
+        <p>島原城。修繕中でした。貴重なお姿を見ることができました。天守閣には、キリシタン史料、郷土史料等があります。島原の乱で立てこもったのは原城だったと知りました。ずいぶん長い間誤解していました。</p> 
+       <p><img src="zouni.JPG" alt="具雑煮の写真" style="width: 50%;"></p>
+        <p>お昼は郷土料理である具雑煮を食べました。 優しい味でしみる。</p>
+      </article>  
+    </div> 
+
+     <footer>
+      <p><small>&copy;Eiko Shibagaki</small></p>
+     </footer>
+
+    </body>
+    </html>
+
+      
